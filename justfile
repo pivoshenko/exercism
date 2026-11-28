@@ -1,22 +1,35 @@
 default:
     @just --list
 
+audit:
+    @echo "no vulnerability scanner reads Gleam manifests"
+
+check: lint audit test
+
+format:
+    for dir in gleam/*/; do (cd "$dir" && gleam format) || exit 1; done
+
 install:
     gleam --version
 
-format:
-    for dir in gleam/*/; do (cd "$dir" && gleam format); done
-
 lint:
-    for dir in gleam/*/; do (cd "$dir" && gleam format --check); done
+    for dir in gleam/*/; do (cd "$dir" && gleam format --check) || exit 1; done
+
+refresh: install update format check
 
 test:
-    for dir in gleam/*/; do (cd "$dir" && gleam test); done
+    for dir in gleam/*/; do (cd "$dir" && gleam test) || exit 1; done
 
 test-exercise EXERCISE:
     cd gleam/{{ EXERCISE }} && gleam test
 
-check: lint test
-
 update:
-    for dir in gleam/*/; do (cd "$dir" && gleam deps update); done
+    #!/usr/bin/env bash
+    set -euo pipefail
+    for dir in gleam/*/; do
+        for attempt in 1 2 3; do
+            (cd "$dir" && gleam deps update) && break
+            [ "$attempt" -lt 3 ] || exit 1
+            sleep 60
+        done
+    done
