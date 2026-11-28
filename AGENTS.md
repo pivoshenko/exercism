@@ -8,7 +8,7 @@ Personal solutions to [exercism.org](https://exercism.org) exercises, currently 
 
 `just --list` for the full set, `CONTRIBUTING.md` for the table. What neither says:
 
-- `just check` (lint then test) is the only gate - there are no GitHub Actions workflows
+- `just check` (lint, audit, then test) is the only gate - there are no GitHub Actions workflows
 - `just test` compiles and runs every project and is slow; iterate with `just test-exercise <dir>`
 - `EXERCISE` is the kebab-case directory name, not the snake_case package name
 
