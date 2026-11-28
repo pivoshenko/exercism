@@ -1,24 +1,24 @@
-import gleam/regex.{Match}
+import gleam/regexp.{Match}
 
 import gleam/option.{Some}
 
 pub fn is_valid_line(line: String) -> Bool {
   let assert Ok(pattern) =
-    regex.from_string("^\\[(DEBUG|INFO|WARNING|ERROR)\\]")
+    regexp.from_string("^\\[(DEBUG|INFO|WARNING|ERROR)\\]")
 
-  regex.check(pattern, line)
+  regexp.check(pattern, line)
 }
 
 pub fn split_line(line: String) -> List(String) {
-  let assert Ok(re) = regex.from_string("<[~*=-]*>")
+  let assert Ok(re) = regexp.from_string("<[~*=-]*>")
 
-  regex.split(re, line)
+  regexp.split(re, line)
 }
 
 pub fn tag_with_user_name(line: String) -> String {
-  let assert Ok(re) = regex.from_string("User\\s+(\\S+)")
+  let assert Ok(re) = regexp.from_string("User\\s+(\\S+)")
 
-  case regex.scan(re, line) {
+  case regexp.scan(re, line) {
     [Match(submatches: [Some(name)], ..)] -> "[USER] " <> name <> " " <> line
 
     _ -> line
