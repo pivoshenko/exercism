@@ -1,8 +1,11 @@
 default:
     @just --list
 
-audit:
+audit: audit-leaks
     @echo "no vulnerability scanner reads Gleam manifests"
+
+audit-leaks:
+    betterleaks git . --no-banner --redact
 
 check: lint audit test
 
