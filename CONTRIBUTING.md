@@ -68,7 +68,7 @@ This project uses [`just`](https://github.com/casey/just) as its task runner. Ru
 | `just install` | Prints the installed Gleam version, confirming the toolchain is available |
 | `just format` | Formats every Gleam exercise project under `gleam/` |
 | `just lint` | Checks that every Gleam exercise project is formatted, without modifying files |
-| `just audit` | No-op - Gleam has no audit command and osv-scanner cannot read `manifest.toml` |
+| `just audit` | Scans the git history for leaked secrets with betterleaks - Gleam has no audit command and osv-scanner cannot read `manifest.toml` |
 | `just test` | Runs the test suite for every Gleam exercise project under `gleam/` |
 | `just test-exercise EXERCISE` | Runs the test suite for a single exercise directory under `gleam/` |
 | `just check` | Runs `lint`, `audit`, then `test`, the full read-only pre-pull-request check |
