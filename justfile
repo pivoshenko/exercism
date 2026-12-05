@@ -1,13 +1,14 @@
 default:
     @just --list
 
+check: lint audit test
+
+refresh: install update format check
+
 audit: audit-leaks
-    @echo "no vulnerability scanner reads Gleam manifests"
 
 audit-leaks:
     betterleaks git . --no-banner --redact
-
-check: lint audit test
 
 format:
     for dir in gleam/*/; do (cd "$dir" && gleam format) || exit 1; done
@@ -18,13 +19,8 @@ install:
 lint:
     for dir in gleam/*/; do (cd "$dir" && gleam format --check) || exit 1; done
 
-refresh: install update format check
-
 test:
     for dir in gleam/*/; do (cd "$dir" && gleam test) || exit 1; done
-
-test-exercise EXERCISE:
-    cd gleam/{{ EXERCISE }} && gleam test
 
 update:
     #!/usr/bin/env bash
