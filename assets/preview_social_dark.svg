@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" font-family="'JetBrainsMono Nerd Font Mono','JetBrainsMono NFM',ui-monospace,Menlo,monospace">
+  <rect width="1280" height="640" fill="#111111"/>
+  <text x="60" y="160" font-size="104" font-weight="700" fill="#e7e5e4" xml:space="preserve">exercism<tspan fill="#57534e">/</tspan><tspan fill="#d4a9ca">gleam</tspan></text>
+  <g transform="translate(0,-32)">
+    <rect x="60" y="252" width="1160" height="332" rx="12" fill="#181818" stroke="#2a2a2a" stroke-width="2"/>
+    <line x1="60" y1="314" x2="1220" y2="314" stroke="#2a2a2a" stroke-width="2"/>
+    <text x="96" y="294" font-size="28" fill="#a8a29e" xml:space="preserve"><tspan fill="#d4a9ca">$</tspan> just test</text>
+    <text x="1184" y="294" font-size="28" fill="#8aaf86" text-anchor="end" xml:space="preserve">no failures</text>
+    <g font-size="30" xml:space="preserve">
+      <text x="96" y="374" fill="#8aaf86">✓</text>
+      <text x="140" y="374" fill="#e7e5e4">roman-numerals</text>
+      <text x="560" y="374" fill="#78716c" text-anchor="end">ok</text>
+      <text x="96" y="426" fill="#8aaf86">✓</text>
+      <text x="140" y="426" fill="#e7e5e4">bob</text>
+      <text x="560" y="426" fill="#78716c" text-anchor="end">ok</text>
+      <text x="96" y="478" fill="#8aaf86">✓</text>
+      <text x="140" y="478" fill="#e7e5e4">bandwagoner</text>
+      <text x="560" y="478" fill="#78716c" text-anchor="end">ok</text>
+      <text x="96" y="530" fill="#57534e">✓</text>
+      <text x="140" y="530" fill="#57534e">...</text>
+    </g>
+    <line x1="606" y1="340" x2="606" y2="558" stroke="#2a2a2a" stroke-width="2"/>
+    <rect x="624" y="336" width="4" height="222" rx="2" fill="#d4a9ca"/>
+    <g font-size="28" xml:space="preserve">
+      <text x="652.0" y="362" fill="#aa89c2">pub fn</text>
+      <text x="769.6" y="362" fill="#8da1c7">shouting_test</text>
+      <text x="988.0" y="362" fill="#a8a29e">() {</text>
+      <text x="685.6" y="400" fill="#e7e5e4">bob.hey</text>
+      <text x="803.2" y="400" fill="#a8a29e">(</text>
+      <text x="820.0" y="400" fill="#d4b070">"WATCH OUT!"</text>
+      <text x="1021.6" y="400" fill="#a8a29e">)</text>
+      <text x="685.6" y="438" fill="#d4a9ca">|</text>
+      <text x="702.4" y="438" fill="#d4a9ca">></text>
+      <text x="736.0" y="438" fill="#e7e5e4">should.equal</text>
+      <text x="937.6" y="438" fill="#a8a29e">(</text>
+      <text x="719.2" y="476" fill="#d4b070">"Whoa, chill out!"</text>
+      <text x="1021.6" y="476" fill="#a8a29e">,</text>
+      <text x="685.6" y="514" fill="#a8a29e">)</text>
+      <text x="652.0" y="552" fill="#a8a29e">}</text>
+    </g>
+  </g>
+</svg>
