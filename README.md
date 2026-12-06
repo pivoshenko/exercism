@@ -8,4 +8,4 @@
 
 ## Overview
 
-[exercism.org](https://exercism.org) is a free online platform for learning and practicing programming through interactive exercises and mentorship. It covers over 60 languages, each organized into a learning path with challenges and real-world projects.
+[exercism.org](https://exercism.org) is a free platform for practicing programming through exercises and mentorship, with tracks for over 60 languages. This repository holds personal solutions, currently for the Gleam track only.

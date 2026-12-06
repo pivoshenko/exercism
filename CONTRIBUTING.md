@@ -14,7 +14,7 @@
 
 Thank you for taking the time to contribute.
 
-These guidelines are intended to make contributions consistent and easy to review across repositories. They are guidance, not hard instructions, and maintainers may adapt them when needed.
+These guidelines keep contributions consistent and easy to review across repositories. Maintainers may adapt them when needed.
 
 ## Reporting Bugs
 
@@ -59,13 +59,13 @@ Concrete examples, API sketches, UI mockups, or references are helpful when rele
 
 ### Local Development
 
-This repository solves Exercism exercises in Gleam, with each exercise living under `gleam/` as its own Gleam project.
+This repository solves Exercism exercises in Gleam. Each exercise is its own Gleam project under `gleam/`.
 
 This project uses [`just`](https://github.com/casey/just) as its task runner. Run `just --list` for the full set; these are the ones you need day to day:
 
 | Command | What it does |
 | --- | --- |
-| `just install` | Prints the installed Gleam version, confirming the toolchain is available |
+| `just install` | Prints the installed Gleam version to confirm the toolchain is available |
 | `just format` | Formats every Gleam exercise project under `gleam/` |
 | `just lint` | Checks that every Gleam exercise project is formatted, without modifying files |
 | `just audit` | Scans the git history for leaked secrets with betterleaks - Gleam has no audit command and osv-scanner cannot read `manifest.toml` |
@@ -76,7 +76,7 @@ This project uses [`just`](https://github.com/casey/just) as its task runner. Ru
 
 1. Fork the repository and clone your fork locally
 2. Create a branch for your change (see [Branches](#branches) for naming)
-3. Run `just check` to format-check and test before opening a pull request
+3. Run `just check` to lint, audit, and test before opening a pull request
 
 > [!IMPORTANT]
 > Behavioral code changes should include or update tests.
@@ -99,7 +99,7 @@ docs/update-sync-flow-diagram
 refactor/mcps-schema-alignment
 ```
 
-A branch covering multiple unrelated changes should be split. One concern per branch makes review and bisect much easier.
+A branch covering multiple unrelated changes should be split. One concern per branch makes review and bisect easier.
 
 ### Commits
 
@@ -116,7 +116,7 @@ This project follows [Conventional Commits](https://www.conventionalcommits.org/
 ```
 
 - **type** - one of the prefixes from the table below
-- **scope** - the module, command, or area being changed (e.g. `sync`, `mcps`, `github`, `landing`, `config`); omit when the change is truly cross-cutting
+- **scope** - the module, command, or area being changed (for example `sync`, `mcps`, `github`, `landing`, `config`); omit when the change is cross-cutting
 - **subject** - imperative mood, lowercase, no trailing period, 72 characters or fewer
 - **body** - optional; use it to explain *why*, not *what*; wrap at 72 characters
 
