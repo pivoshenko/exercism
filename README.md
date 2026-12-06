@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/pivoshenko/exercism">
-    <img alt="exercism - My Exercism solutions" src="https://raw.githubusercontent.com/pivoshenko/exercism/main/assets/preview_social_dark.png" width="800" />
+    <img alt="exercism - My Exercism solutions" src="https://raw.githubusercontent.com/pivoshenko/exercism/main/assets/preview_social_dark.png" width="640" />
   </a>
 </p>
 
