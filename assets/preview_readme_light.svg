@@ -1,0 +1,55 @@
+<!--
+  Light-theme twin of assets/preview_readme_dark.svg, shown by the README <picture> on a light GitHub theme. Same geometry, only colors change:
+    #e7e5e4 -> #1c1917
+    #a8a29e -> #57534e
+    #78716c -> #6b6460
+    #57534e -> #78716c
+    #d4a9ca -> #9a4c88
+    #8aaf86 -> #3d7538
+    #aa89c2 -> #7a4fa3
+    #8da1c7 -> #46609e
+    #d4b070 -> #8a6a1e
+    #181818 -> #f6f8fa
+    #2a2a2a -> #d0d7de
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" font-family="'JetBrainsMono Nerd Font Mono','JetBrainsMono NFM',ui-monospace,Menlo,monospace">
+  <text x="60" y="160" font-size="104" font-weight="700" fill="#1c1917" xml:space="preserve">exercism<tspan fill="#78716c">/</tspan><tspan fill="#9a4c88">gleam</tspan></text>
+  <g transform="translate(0,-32)">
+    <rect x="60" y="252" width="1160" height="332" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="2"/>
+    <line x1="60" y1="314" x2="1220" y2="314" stroke="#d0d7de" stroke-width="2"/>
+    <text x="96" y="294" font-size="28" fill="#57534e" xml:space="preserve"><tspan fill="#9a4c88">$</tspan> just test</text>
+    <text x="1184" y="294" font-size="28" fill="#3d7538" text-anchor="end" xml:space="preserve">no failures</text>
+    <g font-size="30" xml:space="preserve">
+      <text x="96" y="374" fill="#3d7538">✓</text>
+      <text x="140" y="374" fill="#1c1917">roman-numerals</text>
+      <text x="560" y="374" fill="#6b6460" text-anchor="end">ok</text>
+      <text x="96" y="426" fill="#3d7538">✓</text>
+      <text x="140" y="426" fill="#1c1917">bob</text>
+      <text x="560" y="426" fill="#6b6460" text-anchor="end">ok</text>
+      <text x="96" y="478" fill="#3d7538">✓</text>
+      <text x="140" y="478" fill="#1c1917">bandwagoner</text>
+      <text x="560" y="478" fill="#6b6460" text-anchor="end">ok</text>
+      <text x="96" y="530" fill="#78716c">✓</text>
+      <text x="140" y="530" fill="#78716c">...</text>
+    </g>
+    <line x1="606" y1="340" x2="606" y2="558" stroke="#d0d7de" stroke-width="2"/>
+    <rect x="624" y="336" width="4" height="222" rx="2" fill="#9a4c88"/>
+    <g font-size="28" xml:space="preserve">
+      <text x="652.0" y="362" fill="#7a4fa3">pub fn</text>
+      <text x="769.6" y="362" fill="#46609e">shouting_test</text>
+      <text x="988.0" y="362" fill="#57534e">() {</text>
+      <text x="685.6" y="400" fill="#1c1917">bob.hey</text>
+      <text x="803.2" y="400" fill="#57534e">(</text>
+      <text x="820.0" y="400" fill="#8a6a1e">"WATCH OUT!"</text>
+      <text x="1021.6" y="400" fill="#57534e">)</text>
+      <text x="685.6" y="438" fill="#9a4c88">|</text>
+      <text x="702.4" y="438" fill="#9a4c88">></text>
+      <text x="736.0" y="438" fill="#1c1917">should.equal</text>
+      <text x="937.6" y="438" fill="#57534e">(</text>
+      <text x="719.2" y="476" fill="#8a6a1e">"Whoa, chill out!"</text>
+      <text x="1021.6" y="476" fill="#57534e">,</text>
+      <text x="685.6" y="514" fill="#57534e">)</text>
+      <text x="652.0" y="552" fill="#57534e">}</text>
+    </g>
+  </g>
+</svg>

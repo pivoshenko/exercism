@@ -1,6 +1,9 @@
 <p align="center">
   <a href="https://github.com/pivoshenko/exercism">
-    <img alt="exercism - My Exercism solutions" src="https://raw.githubusercontent.com/pivoshenko/exercism/main/assets/preview_social_dark.png" width="640" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pivoshenko/exercism/main/assets/preview_readme_dark.svg" />
+      <img alt="exercism - My Exercism solutions" src="https://raw.githubusercontent.com/pivoshenko/exercism/main/assets/preview_readme_light.svg" width="640" />
+    </picture>
   </a>
 </p>
 
