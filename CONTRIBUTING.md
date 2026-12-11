@@ -7,14 +7,13 @@
     - [How to Submit an Enhancement](#how-to-submit-an-enhancement)
   - [Code Contributions](#code-contributions)
     - [Local Development](#local-development)
-    - [CI/CD](#cicd)
     - [Branches](#branches)
     - [Commits](#commits)
     - [Pull Requests](#pull-requests)
 
 Thank you for taking the time to contribute.
 
-These guidelines keep contributions consistent and easy to review across repositories. Maintainers may adapt them when needed.
+These guidelines are intended to make contributions consistent and easy to review across repositories. They are guidance, not hard instructions, and maintainers may adapt them when needed.
 
 ## Reporting Bugs
 
@@ -35,8 +34,7 @@ Open a bug report and provide the following:
 - Relevant environment details (for example OS, runtime, browser, framework versions)
 - Logs, stack traces, screenshots, or recordings when useful
 
-If the issue is intermittent, describe how often it happens and known triggers.
-If the issue appeared after a change, mention the last known working version or commit if available.
+If the issue is intermittent, describe how often it happens and known triggers. If the issue appeared after a change, mention the last known working version or commit if available.
 
 ## Suggesting Enhancements
 
@@ -59,7 +57,7 @@ Concrete examples, API sketches, UI mockups, or references are helpful when rele
 
 ### Local Development
 
-This repository solves Exercism exercises in Gleam. Each exercise is its own Gleam project under `gleam/`.
+This project needs [Gleam](https://github.com/gleam-lang/gleam) and [betterleaks](https://github.com/betterleaks/betterleaks). It solves [Exercism](https://exercism.org) exercises in Gleam, and each exercise is its own Gleam project under `gleam/`.
 
 This project uses [`just`](https://github.com/casey/just) as its task runner. Run `just --list` for the full set; these are the ones you need day to day:
 
@@ -68,38 +66,35 @@ This project uses [`just`](https://github.com/casey/just) as its task runner. Ru
 | `just install` | Prints the installed Gleam version to confirm the toolchain is available |
 | `just format` | Formats every Gleam exercise project under `gleam/` |
 | `just lint` | Checks that every Gleam exercise project is formatted, without modifying files |
-| `just audit` | Scans the git history for leaked secrets with betterleaks - Gleam has no audit command and osv-scanner cannot read `manifest.toml` |
+| `just audit` | Scans the git history for leaked secrets with betterleaks - Gleam has no audit command and [osv-scanner](https://github.com/google/osv-scanner) cannot read `manifest.toml` |
 | `just test` | Runs the test suite for every Gleam exercise project under `gleam/` |
 | `just check` | Runs `lint`, `audit`, then `test`, the full read-only pre-pull-request check |
 | `just refresh` | Runs `install`, `update`, `format`, then `check` |
 | `just update` | Updates Gleam dependencies for every exercise project |
 
 1. Fork the repository and clone your fork locally
-2. Create a branch for your change (see [Branches](#branches) for naming)
-3. Run `just check` to lint, audit, and test before opening a pull request
+2. Create a branch using the naming pattern described below
+3. Make your changes, then run `just check` before opening a pull request
 
 > [!IMPORTANT]
 > Behavioral code changes should include or update tests.
 
-### CI/CD
-
-This repository has no GitHub Actions workflows; run the checks above locally before opening a pull request.
+There are no GitHub Actions workflows, so `just check` locally is the whole gate.
 
 ### Branches
 
-Branch names follow the pattern `<type>/<short-description>` using the same type prefixes as commits.
-The description should be lowercase kebab-case, brief, and specific enough to identify the change at a glance.
+Branch names follow the pattern `<type>/<short-description>` using the same type prefixes as commits. The description should be lowercase kebab-case, brief, and specific enough to identify the change at a glance.
 
 Examples:
 
 ```
-feat/github-token-refresh
-fix/private-repo-archive-auth
-docs/update-sync-flow-diagram
-refactor/mcps-schema-alignment
+feat/gleam-high-school-sweetheart
+fix/gleam-stdlib-test-runner-cap
+docs/readme-badge-row
+build/just-leak-scan
 ```
 
-A branch covering multiple unrelated changes should be split. One concern per branch makes review and bisect easier.
+A branch covering multiple unrelated changes should be split. One concern per branch makes review and bisect much easier.
 
 ### Commits
 
@@ -116,7 +111,7 @@ This project follows [Conventional Commits](https://www.conventionalcommits.org/
 ```
 
 - **type** - one of the prefixes from the table below
-- **scope** - the module, command, or area being changed (for example `sync`, `mcps`, `github`, `landing`, `config`); omit when the change is cross-cutting
+- **scope** - the module, command, or area being changed (e.g. `gleam`, `log-parser`, `just`, `readme`, `assets`); omit when the change is truly cross-cutting
 - **subject** - imperative mood, lowercase, no trailing period, 72 characters or fewer
 - **body** - optional; use it to explain *why*, not *what*; wrap at 72 characters
 
@@ -131,7 +126,7 @@ This project follows [Conventional Commits](https://www.conventionalcommits.org/
 | `test`     | Adding, updating, or fixing tests without changing production code                                      |
 | `chore`    | Maintenance tasks that don't affect source code or tests (dependency bumps, config tweaks, .gitignore)  |
 | `ci`       | Changes to CI/CD configuration and scripts (GitHub Actions, workflows, pipelines)                       |
-| `build`    | Changes to the build system or external dependencies (Cargo.toml, build scripts, Makefile)              |
+| `build`    | Changes to the build system or external dependencies (manifests, build scripts, justfile)               |
 | `perf`     | A code change that improves performance without altering functionality                                  |
 | `style`    | Formatting-only changes (whitespace, semicolons, linting) with no logic changes                         |
 | `design`   | Changes to visual or UI design assets and layout                                                        |
@@ -140,10 +135,10 @@ This project follows [Conventional Commits](https://www.conventionalcommits.org/
 **Examples**
 
 ```
-feat(sync): support skills source sub-directory selection
-fix(github): url-encode git refs in API tarball endpoint
-refactor(mcps): align mcps[] schema with skills[]
-docs(config): document browser URL auto-rewriting for --config
+feat(gleam): add exercise
+fix(gleam): cap gleam_stdlib below 0.60 to restore test runner compatibility
+refactor(log-parser): migrate from gleam/regex to gleam_regexp
+build(just): scan git history for leaks with betterleaks
 ```
 
 ### Pull Requests
