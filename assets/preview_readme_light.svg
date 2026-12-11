@@ -12,7 +12,7 @@
     #181818 -> #f6f8fa
     #2a2a2a -> #d0d7de
 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" font-family="'JetBrainsMono Nerd Font Mono','JetBrainsMono NFM',ui-monospace,Menlo,monospace">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 33 1280 560" width="1280" height="560" font-family="'JetBrainsMono Nerd Font Mono','JetBrainsMono NFM',ui-monospace,Menlo,monospace">
   <text x="60" y="160" font-size="104" font-weight="700" fill="#1c1917" xml:space="preserve">exercism<tspan fill="#78716c">/</tspan><tspan fill="#9a4c88">gleam</tspan></text>
   <g transform="translate(0,-32)">
     <rect x="60" y="252" width="1160" height="332" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="2"/>
