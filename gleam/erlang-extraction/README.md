@@ -81,6 +81,7 @@ It should use the [`gb_trees:empty/0` function][empty] from the Erlang standard 
 The `insert` function should take a `GbTree` and a key and value to insert into the tree. It should return a new `GbTree` with the key and value inserted.
 
 The function should take three arguments:
+
 1. The `GbTree` to insert into.
 2. The key to insert.
 3. The value to insert.
@@ -92,6 +93,7 @@ It should use the [`gb_trees:insert/3` function][insert] from the Erlang standar
 The `delete` function should take a `GbTree` and a key to delete from the tree. It should return a new `GbTree` with the key and value deleted.
 
 The function should take two arguments:
+
 1. The `GbTree` to delete from.
 2. The key to delete.
 
