@@ -61,16 +61,16 @@ This project needs [Gleam](https://github.com/gleam-lang/gleam) and [betterleaks
 
 This project uses [`just`](https://github.com/casey/just) as its task runner. Run `just --list` for the full set; these are the ones you need day to day:
 
-| Command | What it does |
-| --- | --- |
-| `just install` | Prints the installed Gleam version to confirm the toolchain is available |
-| `just format` | Formats every Gleam exercise project under `gleam/` |
-| `just lint` | Checks that every Gleam exercise project is formatted, without modifying files |
-| `just audit` | Scans the git history for leaked secrets with betterleaks - Gleam has no audit command and [osv-scanner](https://github.com/google/osv-scanner) cannot read `manifest.toml` |
-| `just test` | Runs the test suite for every Gleam exercise project under `gleam/` |
-| `just check` | Runs `lint`, `audit`, then `test`, the full read-only pre-pull-request check |
-| `just refresh` | Runs `install`, `update`, `format`, then `check` |
-| `just update` | Updates Gleam dependencies for every exercise project |
+| Command        | What it does                                                                                                                                                                |
+| -------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `just install` | Prints the installed Gleam version to confirm the toolchain is available                                                                                                    |
+| `just format`  | Formats every Gleam exercise project under `gleam/`                                                                                                                         |
+| `just lint`    | Checks that every Gleam exercise project is formatted, without modifying files                                                                                              |
+| `just audit`   | Scans the git history for leaked secrets with betterleaks - Gleam has no audit command and [osv-scanner](https://github.com/google/osv-scanner) cannot read `manifest.toml` |
+| `just test`    | Runs the test suite for every Gleam exercise project under `gleam/`                                                                                                         |
+| `just check`   | Runs `lint`, `audit`, then `test`, the full read-only pre-pull-request check                                                                                                |
+| `just refresh` | Runs `install`, `update`, `format`, then `check`                                                                                                                            |
+| `just update`  | Updates Gleam dependencies for every exercise project                                                                                                                       |
 
 1. Fork the repository and clone your fork locally
 2. Create a branch using the naming pattern described below
@@ -113,7 +113,7 @@ This project follows [Conventional Commits](https://www.conventionalcommits.org/
 - **type** - one of the prefixes from the table below
 - **scope** - the module, command, or area being changed (e.g. `gleam`, `log-parser`, `just`, `readme`, `assets`); omit when the change is truly cross-cutting
 - **subject** - imperative mood, lowercase, no trailing period, 72 characters or fewer
-- **body** - optional; use it to explain *why*, not *what*; wrap at 72 characters
+- **body** - optional; use it to explain _why_, not _what_; wrap at 72 characters
 
 **Type prefixes**
 
